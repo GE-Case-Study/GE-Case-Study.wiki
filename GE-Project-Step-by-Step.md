@@ -1,36 +1,34 @@
 
-#### Table of Contents: 
+### Table of Contents: 
 
-**[Installation Requirements](#1.-installation-requirements)**<br>
-**[Merging GE Dataset](#2.-merging-ge-dataset)**<br>
-**[Dataset Variability](#3.-dataset-variability)**<br>
-**[Interactive Dashboard](#4.-interactive-dashboard)**<br>
-**[Predictive Modeling](#5.-predictive-modeling)**<br>
-**[GE Application](#6.-ge-application)**<br>
+**[Installation Requirements](#installation-requirements)**<br>
+**[Stating The Problem](#stating-the-problem)**<br>
+**[Merging GE Dataset](#merging-ge-dataset)**<br>
+**[Dataset Variability](#dataset-variability)**<br>
+**[Interactive Dashboard](#interactive-dashboard)**<br>
+**[Predictive Modeling](#predictive-modeling)**<br>
+**[GE Application](#ge-application)**<br>
 
-## Installation Requirements
-
-**Required Packages**
-
- pycaret
- pandas_profiing
-
-**Required Softwares**
-
- RStudio
- Tableau
- Jupyter
- Quarto
+***
 
 
+## Installation Requirements:
+
+***Required Packages***
+
+ pycaret <br>
+ pandas_profiing <br>
+
+***Required Softwares***
+
+ RStudio <br>
+ Tableau <br>
+ Jupyter <br>
+ Quarto <br>
 
 
-
-
-
-
-
-## 1. Stating The Problem 
+***
+## Stating The Problem 
 
 In the first half of 2018, gas turbines 
 belonging to four of our aircraft operators have been 
@@ -40,43 +38,30 @@ unplanned outages and requires unscheduled maintenance. The
 result is several days of unplanned downtime for our customers 
 and a decreased ability to effectively manage GE inventory.
 
+<br>
 
-
-
-
-
-
-
-
-
-
-
-
-## 2. Merging GE Dataset 
+## Merging GE Dataset 
 
  Use R/MySQL to join these seven datasets, ensuring the correct unit of analysis and the computations of any needed variables
 
+<br>
 
-
-
-## 3. Dataset Variability
+## Dataset Variability
 
  Using Jupyter to showcare an overview of the variability within the merged data.
 
+<br>
 
-
-
-## 4. Interactive Dashboard 
+## Interactive Dashboard 
 
  Tableau interactive dashboard to showcase relevant features and interesting results.
 
+<br>
 
-
-## 5. Predictive Modeling
+## Predictive Modeling
 Create models for predicting RUL based on relevant features
 
+<br>
 
-
-
-## 6. GE Application
+## GE Application
 Turning the predictive model into an app for efficiency
