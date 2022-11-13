@@ -44,7 +44,7 @@ and a decreased ability to effectively manage GE inventory.
 
  1. Use R/MySQL to merge seven datasets into one, with technically corrected variables and consistency tested data types. 
  2. Create the variable 'distance' using information already provided throughout the different datasets.
-     a. Involved using different types of join function to get the longitude/latitude variables from one dataset onto the final dataset in 
+     a. Involved using different types of join functions to get the longitude/latitude variables from one dataset onto the final dataset in 
         order to use the haversine method of calculating distance with a destination and departure longitude/latitude. 
 
 <br>
@@ -68,7 +68,7 @@ and a decreased ability to effectively manage GE inventory.
  1. Use the software Quarto and package *pycaret* to summarize the overall dataset. 
  2. Setup a regression model and compare different representations of the data based on model accuracy and fitness.
  3. Construct and evaluate the best model to determine how good it is at predicting the variable 'rul'.
- 4. Create an embedded app of the evaluated model
+ 4. Create an embedded app of the evaluated model.
 
 <br>
 
