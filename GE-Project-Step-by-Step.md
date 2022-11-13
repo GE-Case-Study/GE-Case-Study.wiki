@@ -1,12 +1,12 @@
 
 #### Table of Contents: 
 
-**[Installation Requirements](#installation-requirements)**<br>
-**[Merging GE Dataset](#merging-ge-dataset)**<br>
-**[Dataset Variability](#dataset-variability)**<br>
-**[Interactive Dashboard](#interactive-dashboard)**<br>
-**[Predictive Modeling](#predictive-modeling)**<br>
-**[GE Application](#ge-application)**<br>
+**[Installation Requirements](#1.-installation-requirements)**<br>
+**[Merging GE Dataset](#2.-merging-ge-dataset)**<br>
+**[Dataset Variability](#3.-dataset-variability)**<br>
+**[Interactive Dashboard](#4.-interactive-dashboard)**<br>
+**[Predictive Modeling](#5.-predictive-modeling)**<br>
+**[GE Application](#6.-ge-application)**<br>
 
 ## Installation Requirements
 
@@ -30,7 +30,7 @@
 
 
 
-## Stating The Problem 
+## 1. Stating The Problem 
 
 In the first half of 2018, gas turbines 
 belonging to four of our aircraft operators have been 
@@ -52,31 +52,31 @@ and a decreased ability to effectively manage GE inventory.
 
 
 
-## Merging GE Dataset 
+## 2. Merging GE Dataset 
 
  Use R/MySQL to join these seven datasets, ensuring the correct unit of analysis and the computations of any needed variables
 
 
 
 
-## Dataset Variability
+## 3. Dataset Variability
 
  Using Jupyter to showcare an overview of the variability within the merged data.
 
 
 
 
-## Interactive Dashboard 
+## 4. Interactive Dashboard 
 
  Tableau interactive dashboard to showcase relevant features and interesting results.
 
 
 
-## Predictive Modeling
+## 5. Predictive Modeling
 Create models for predicting RUL based on relevant features
 
 
 
 
-## GE Application
+## 6. GE Application
 Turning the predictive model into an app for efficiency
