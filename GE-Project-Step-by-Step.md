@@ -1,4 +1,3 @@
-## GE Project Step-by-Step
 
 #### Table of Contents: 
 
