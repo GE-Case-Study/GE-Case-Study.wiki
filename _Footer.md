@@ -1,1 +1,1 @@
-Link to our presentation: **[GE Case Study](#ge_pres_final.qmd)**<br>
+Link to our presentation: **[GE Case Study](ge_pres_final.qmd)**<br>
