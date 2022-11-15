@@ -1,1 +1,1 @@
-Link to our presentation: **[GE Case Study](https://github.com/GE-Case-Study/GE-Case-Study/tree/main/GE-Case-Study.github.io)**<br>
+Link to our presentation: **[GE Case Study (GE_pres_final.html)](https://github.com/GE-Case-Study/GE-Case-Study/tree/main/GE-Case-Study.github.io)**<br>
